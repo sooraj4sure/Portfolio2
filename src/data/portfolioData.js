@@ -160,16 +160,27 @@ export const skillGroups = [
 // ─────────────────────────────────────────
 export const experience = [
   {
+    period: "Dec 2025 – Present",
+    title: "AI Generalist & Web Developer",
+    company: "Evenlyn Studio",
+    color: "#e8c55a",
+    desc: "Design and develop responsive business websites and online stores for clients using Next.js, with SEO built into every page. Automated workflow and email drafting, replies and follow-ups with LLM-based workflows. Used LLMs for AI-assisted research and structured data extraction from documents, emails and web pages",
+    tags: ["Python","NextJs","MongoDB","LLM","N8N","Claude API","cloudflare","RAG","AI Intigration"],
+  },
+
+
+  
+  {
     period: "Apr 2026 – Present",
-    title: "Machine Learning Developer",
+    title: "Artificial Inteligence & Automation Developer",
     company: "Freelance / Self-Initiated",
     color: "#e8c55a",
     desc: "Designed and deployed production-ready ML applications covering NLP, predictive analytics, and recommender systems. Built end-to-end pipelines from data collection through model training, evaluation, and Streamlit deployment.",
-    tags: ["Python","Scikit-learn","Streamlit","NLP","EDA","XGBoost"],
+    tags: ["Python","Scikit-learn","Streamlit","NLP","EDA","XGBoost","RAG","N8N"],
   },
     {
     period: "Dec 2025 – Apr 2026",
-    title: "Machine Learning Intern",
+    title: "Machine Learning Intern (Learning Based)",
     company: "Codec Technologies",
     color: "#e8c55a",
     desc: "Designed and deployed production-ready ML applications covering NLP, predictive analytics, and recommender systems. Built end-to-end pipelines from data collection through model training, evaluation, and Streamlit deployment.",
